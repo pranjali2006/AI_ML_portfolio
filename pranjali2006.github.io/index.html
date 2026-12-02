@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pranjali Yewale | AI &amp; Data Science Student Portfolio</title>
+  <meta
+    name="description"
+    content="Personal portfolio of Pranjali Yewale — Third Year B.Tech Artificial Intelligence and Data Science student (CGPA 9.63) exploring Machine Learning, Deep Learning, Artificial Neural Networks, and Data Science."
+  />
+  <meta
+    name="keywords"
+    content="Pranjali Yewale, AI and Data Science, Machine Learning, Deep Learning, Artificial Neural Networks, Python, TensorFlow, Keras, Portfolio"
+  />
+  <meta name="author" content="Pranjali Yewale" />
+  <meta name="theme-color" content="#070b14" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://pranjali2006.github.io/" />
+  <meta property="og:title" content="Pranjali Yewale | AI &amp; Data Science Student" />
+  <meta
+    property="og:description"
+    content="AI &amp; Data Science Student | Aspiring AI/ML Engineer | Exploring Deep Learning and Research"
+  />
+  <meta property="og:image" content="assets/images/profile.png" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="canonical" href="https://pranjali2006.github.io/" />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Pranjali Yewale Home">
+        <span class="brand-mark" aria-hidden="true">PY</span>
+        <span class="brand-text">Pranjali Yewale</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#featured-projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#research" class="nav-link">Research</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#resume" class="nav-link">Resume</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        aria-label="Open navigation menu"
+      >
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <nav aria-label="Mobile Navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link">Home</a></li>
+          <li><a href="#about" class="mobile-nav-link">About Me</a></li>
+          <li><a href="#education" class="mobile-nav-link">Education</a></li>
+          <li><a href="#skills" class="mobile-nav-link">Technical Skills</a></li>
+          <li><a href="#featured-projects" class="mobile-nav-link">Featured Projects</a></li>
+          <li><a href="#additional-projects" class="mobile-nav-link">Additional Projects</a></li>
+          <li><a href="#experience" class="mobile-nav-link">Internship Experience</a></li>
+          <li><a href="#research" class="mobile-nav-link">Research Interests</a></li>
+          <li><a href="#certifications" class="mobile-nav-link">Certifications</a></li>
+          <li><a href="#resume" class="mobile-nav-link">Resume</a></li>
+          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HOME / HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>B.Tech AI &amp; Data Science · Third Year · CGPA 9.63</span>
+          </div>
+
+          <h1 class="hero-title">Pranjali Yewale</h1>
+
+          <p class="hero-headline">
+            AI &amp; Data Science Student | Aspiring AI/ML Engineer | Exploring Deep Learning and Research
+          </p>
+
+          <p class="hero-intro">
+            I am a Third Year B.Tech student specializing in Artificial Intelligence and Data Science,
+            with a strong interest in Machine Learning, Deep Learning and Data-driven problem solving.
+            I focus on understanding the mathematics and logic behind algorithms, implementing models,
+            and experimenting with neural networks on real-world problems.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#featured-projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#resume" class="btn btn-secondary" id="hero-resume-btn">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-links" aria-label="Professional Profiles">
+            <a
+              href="https://github.com/pranjali2006"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/pranjali-yewale"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <a href="mailto:yewalepranjali@gmail.com" class="social-pill">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="M3 7l9 6 9-6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>yewalepranjali@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-profile-card" aria-label="Student Profile Summary">
+          <div class="profile-photo-wrap">
+            <img
+              src="assets/images/profile.png"
+              alt="Portrait of Pranjali Yewale, Third Year B.Tech AI and Data Science student"
+              class="profile-photo"
+              width="280"
+              height="320"
+            />
+          </div>
+          <div class="profile-meta">
+            <div class="meta-row">
+              <span class="meta-label">Academic Track</span>
+              <span class="meta-value">B.Tech AI &amp; Data Science (3rd Year)</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label">Academic Standing</span>
+              <span class="meta-value highlight-mono">CGPA 9.63</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label">Current Exploration</span>
+              <span class="meta-value">ANNs, Deep Learning &amp; TensorFlow/Keras</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label">Seeking</span>
+              <span class="meta-value">AI/ML, Data Science &amp; Research Internships</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">01</span>
+          <div>
+            <p class="section-kicker">Profile &amp; Direction</p>
+            <h2 class="section-title">About Me</h2>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="surface-card about-narrative">
+            <p>
+              I am a Third Year B.Tech student specializing in Artificial Intelligence and Data Science,
+              with a strong interest in Machine Learning, Deep Learning and Data-driven problem solving.
+            </p>
+            <p>
+              I enjoy understanding the mathematics and logic behind machine learning algorithms,
+              implementing models, experimenting with neural networks and developing practical
+              solutions to real-world problems.
+            </p>
+            <p>
+              My interests include Artificial Neural Networks, Deep Learning, Computer Vision,
+              Natural Language Processing and research-oriented AI applications.
+            </p>
+          </div>
+
+          <div class="about-pillars">
+            <article class="surface-card pillar-card">
+              <h3 class="pillar-title">Learning Approach</h3>
+              <p class="pillar-text">
+                Prioritizing first-principles understanding — studying how optimization,
+                backpropagation, and loss landscapes work before scaling up to frameworks.
+              </p>
+            </article>
+
+            <article class="surface-card pillar-card">
+              <h3 class="pillar-title">Career Interests</h3>
+              <ul class="tag-list">
+                <li class="tag">Artificial Intelligence</li>
+                <li class="tag">Machine Learning</li>
+                <li class="tag">Deep Learning</li>
+                <li class="tag">Data Science</li>
+                <li class="tag">AI/ML Engineering</li>
+                <li class="tag">Research &amp; Development</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION SECTION -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">02</span>
+          <div>
+            <p class="section-kicker">Academic Background</p>
+            <h2 class="section-title">Education</h2>
+          </div>
+        </div>
+
+        <article class="surface-card education-card">
+          <div class="education-main">
+            <div class="education-badge-row">
+              <span class="status-pill status-active">Ongoing · Third Year</span>
+              <span class="mono-meta">B.Tech Degree Program</span>
+            </div>
+            <h3 class="education-degree">
+              Bachelor of Technology (B.Tech) — Artificial Intelligence and Data Science
+            </h3>
+            <p class="education-institution">
+              Zeal College of Engineering and Research, Pune · Savitribai Phule Pune University (SPPU)
+            </p>
+            <p class="education-focus">
+              Building a rigorous foundation across data analytics, statistical reasoning,
+              classical machine learning algorithms, and artificial neural network architectures.
+            </p>
+          </div>
+
+          <div class="education-cgpa-box">
+            <span class="cgpa-label">Current CGPA</span>
+            <span class="cgpa-value">9.63</span>
+            <span class="cgpa-scale">on a 10.0 scale</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. TECHNICAL SKILLS SECTION -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">03</span>
+          <div>
+            <p class="section-kicker">Capabilities &amp; Learning Stack</p>
+            <h2 class="section-title">Technical Skills</h2>
+          </div>
+        </div>
+
+        <p class="section-lead">
+          Organized by domain without artificial percentage bars — clearly separating core
+          implemented concepts from frameworks currently being learned and applied.
+        </p>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Populated cleanly from PORTFOLIO_DATA in js/script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. FEATURED PROJECTS SECTION -->
+    <section id="featured-projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">04</span>
+          <div>
+            <p class="section-kicker">Priority Engineering &amp; Modeling Work</p>
+            <h2 class="section-title">Featured Projects</h2>
+          </div>
+        </div>
+
+        <p class="section-lead">
+          Priority projects spanning Deep Learning and Machine Learning. Each entry accurately
+          reflects current development status, verified links, and open areas pending documentation.
+        </p>
+
+        <div class="projects-grid" id="featured-projects-grid">
+          <!-- Populated from PORTFOLIO_DATA in js/script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ADDITIONAL PROJECTS SECTION -->
+    <section id="additional-projects" class="section">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div class="section-header-left">
+            <span class="section-index">05</span>
+            <div>
+              <p class="section-kicker">Regression, EDA &amp; Applied Builds</p>
+              <h2 class="section-title">Additional Projects</h2>
+            </div>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filter additional projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="Machine Learning">Machine Learning</button>
+            <button type="button" class="filter-btn" data-filter="Data Analytics &amp; Applied Development">
+              Data Analytics &amp; Applied
+            </button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="additional-projects-grid">
+          <!-- Populated from PORTFOLIO_DATA in js/script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. INTERNSHIP EXPERIENCE & TRAINING SECTION -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">06</span>
+          <div>
+            <p class="section-kicker">Practical Exposure &amp; Training</p>
+            <h2 class="section-title">Internship Experience</h2>
+          </div>
+        </div>
+
+        <p class="section-lead">
+          Internship entries are listed individually alongside editable placeholders where detailed
+          records are pending verification. Professional training is tracked separately below.
+        </p>
+
+        <div class="experience-timeline" id="experience-list">
+          <!-- Populated from PORTFOLIO_DATA in js/script.js -->
+        </div>
+
+        <div class="training-subsection">
+          <h3 class="subsection-title">Professional Learning &amp; Training</h3>
+          <div id="training-list">
+            <!-- Populated from PORTFOLIO_DATA in js/script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. RESEARCH INTERESTS SECTION -->
+    <section id="research" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">07</span>
+          <div>
+            <p class="section-kicker">Areas of Study &amp; Exploration</p>
+            <h2 class="section-title">Research Interests</h2>
+          </div>
+        </div>
+
+        <div class="surface-card research-disclaimer">
+          <p>
+            <strong>Exploration Focus:</strong> The areas below represent active learning topics
+            and long-term research interests in neural architectures, sequence modeling, and modern
+            AI systems — not published papers or completed research positions.
+          </p>
+        </div>
+
+        <div class="research-grid" id="research-grid">
+          <!-- Populated from PORTFOLIO_DATA in js/script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CERTIFICATIONS & ACHIEVEMENTS SECTION -->
+    <section id="certifications" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">08</span>
+          <div>
+            <p class="section-kicker">Verified Records &amp; Editable Slots</p>
+            <h2 class="section-title">Certifications &amp; Achievements</h2>
+          </div>
+        </div>
+
+        <div class="certs-grid" id="certifications-grid">
+          <!-- Populated from PORTFOLIO_DATA in js/script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. RESUME SECTION -->
+    <section id="resume" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">09</span>
+          <div>
+            <p class="section-kicker">Curriculum Vitae</p>
+            <h2 class="section-title">Resume</h2>
+          </div>
+        </div>
+
+        <div class="surface-card resume-card" id="resume-card">
+          <div class="resume-copy">
+            <span class="status-pill status-pending" id="resume-status-pill">Resume PDF Pending Upload</span>
+            <h3 class="resume-title">Curriculum Vitae — Pranjali Yewale</h3>
+            <p class="resume-description" id="resume-description">
+              A verified PDF copy of my resume will be linked directly at
+              <code>resume/resume.pdf</code> once finalized. In the meantime, you can review my
+              academic standing, project work, and experience here or request a copy directly via email.
+            </p>
+          </div>
+
+          <div class="resume-actions">
+            <a
+              href="resume/resume.pdf"
+              download="Pranjali_Yewale_Resume.pdf"
+              class="btn btn-primary"
+              id="resume-download-link"
+              hidden
+            >
+              <span>Download Resume (PDF)</span>
+            </a>
+
+            <a
+              href="mailto:yewalepranjali@gmail.com?subject=Resume%20Request%20-%20Pranjali%20Yewale"
+              class="btn btn-primary"
+              id="resume-request-link"
+            >
+              <span>Request Resume via Email</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/pranjali-yewale"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              <span>View LinkedIn Profile</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. CONTACT SECTION -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">10</span>
+          <div>
+            <p class="section-kicker">Connect &amp; Collaborations</p>
+            <h2 class="section-title">Contact</h2>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="surface-card contact-info-card">
+            <h3 class="contact-heading">Open to Internships &amp; Research Discussions</h3>
+            <p class="contact-copy">
+              I am actively seeking AI/ML, Data Science, and Research internship opportunities where
+              I can apply analytical rigor, learn from experienced engineers, and contribute to
+              meaningful projects.
+            </p>
+
+            <div class="contact-links">
+              <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <div class="contact-value-row">
+                  <a href="mailto:yewalepranjali@gmail.com" class="contact-link">yewalepranjali@gmail.com</a>
+                  <button type="button" class="copy-btn" id="copy-email-btn" data-email="yewalepranjali@gmail.com">
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">GitHub</span>
+                <a
+                  href="https://github.com/pranjali2006"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-link"
+                >
+                  github.com/pranjali2006
+                </a>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">LinkedIn</span>
+                <a
+                  href="https://www.linkedin.com/in/pranjali-yewale"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-link"
+                >
+                  linkedin.com/in/pranjali-yewale
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <form class="surface-card contact-form" id="contact-form">
+            <h3 class="contact-heading">Send a Direct Message</h3>
+            <p class="form-note">
+              Static GitHub Pages compatible — opens your default email client with a structured message.
+            </p>
+
+            <div class="form-field">
+              <label for="sender-name">Your Name</label>
+              <input id="sender-name" name="name" type="text" required placeholder="Recruiter / Researcher Name" />
+            </div>
+
+            <div class="form-field">
+              <label for="sender-subject">Subject</label>
+              <input id="sender-subject" name="subject" type="text" required placeholder="AI/ML Internship Opportunity" />
+            </div>
+
+            <div class="form-field">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="4" required placeholder="Share role details, research topic, or question..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Compose Email</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="current-year">2026</span> Pranjali Yewale · B.Tech Artificial Intelligence &amp; Data Science
+      </p>
+      <div class="footer-links">
+        <a href="https://github.com/pranjali2006" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/pranjali-yewale" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#home">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div
+    class="modal-overlay"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-dialog" role="document">
+      <div class="modal-header">
+        <div>
+          <p class="modal-domain" id="modal-domain"></p>
+          <h2 class="modal-title" id="modal-title"></h2>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
+          &times;
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
